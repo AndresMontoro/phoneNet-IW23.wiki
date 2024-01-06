@@ -62,7 +62,7 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 
 # Selección de herramientas
 * Visual Studio Code.
-* Alguna herramienta para hacer los diagramas [por determinar]
+* LucidApp. Para el diseño de diagramas.
 * Git. Para el control de versiones.
 * Discord. Para las reuniones online.
 * phpmyadmin. Como cliente de bases de datos.
