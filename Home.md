@@ -75,6 +75,7 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 
 # Análisis del Sistema.
 ## Diagrama de casos de uso.
+![Copia de Diagrama de caso de uso - Usuario - Diagrama de caso de uso](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/f2fd0b9b-9507-4c86-8454-e012cd474eef)
 ## Modelo conceptual de datos.
 ## Modelo de interfaz de usuario y navegación.
 
