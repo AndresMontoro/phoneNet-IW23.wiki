@@ -80,6 +80,8 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 ![Copia de Diagrama de caso de uso - Administrador - Diagrama de caso de uso (1)](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/253f03b3-1804-440f-a75c-6e8940efbf50)
 
 ## Modelo conceptual de datos.
+
+
 ## Modelo de interfaz de usuario y navegación.
 
 # Diseño y construcción del sistema.
@@ -87,6 +89,8 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 ## Diagrama de contenedores C4.
 ## Diagrama de componentes C4.
 ## Diagramas de clases UML.
+![Clase UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/34d6d9cb-3006-4209-a893-7c508d07b5ba)
+
 ## Diagrama de arquitectura física.
 
 # Pruebas del sistema.
