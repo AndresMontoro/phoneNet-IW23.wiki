@@ -1,4 +1,5 @@
-# Roles asignados
+# Planificación
+## Roles asignados
 
 **Roles de la metodología Scrum**
 * Scrum Master: Todos.
@@ -67,3 +68,4 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 * Discord. Para las reuniones online.
 * phpmyadmin. Como cliente de bases de datos.
 
+# 
