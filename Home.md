@@ -2,27 +2,28 @@
 ## Roles asignados
 
 **Roles de la metodología Scrum**
-* Scrum Master: Todos.
-* Product owner: Todos.
-* Arquitecto software: Todos.
-* Analista: Todos.
-* Diseñador: Todos.
-* Programador: Todos.
-* Tester: Todos.
-* Administrador de sistemas: Todos.
+> * Scrum Master: Todos.
+> * Product owner: Todos.
+> * Arquitecto software: Todos.
+> * Analista: Todos.
+> * Diseñador: Todos.
+> * Programador: Todos.
+> * Tester: Todos.
+> * Administrador de sistemas: Todos.
 
 ## Periodicidad y ubicación de reuniones
-Daily Scrum: reunión de 15 mins online en la que discutiremos qué se ha hecho.
-Sprint Planning: reunión presencial en la ESI en la que decidiremos los objetivos del siguiente sprint y cómo los implementaremos.
-Sprint Review Meeting: reunión online en la que veremos el resultado de la Sprint (cada sprint durará dos semanas.
-Sprint Restrospective Meeting: reunión presencial en la ESI en la que veremos las impresiones del sprint y posibles mejoras.
+**La planificación y ubicación de las reuniones es la siguiente:**
+> Daily Scrum: reunión de 15 mins online en la que discutiremos qué se ha hecho.
+> Sprint Planning: reunión presencial en la ESI en la que decidiremos los objetivos del siguiente sprint y cómo los implementaremos.
+> Sprint Review Meeting: reunión online en la que veremos el resultado de la Sprint (cada sprint durará dos semanas.
+> Sprint Restrospective Meeting: reunión presencial en la ESI en la que veremos las impresiones del sprint y posibles mejoras.
 
 ## Roadmap del proyecto
-Definido en los MileStore del proyecto.
+> Definido en los MileStore del proyecto.
 
 
 ## Definición del DONE
-Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido previamente testeado.
+> Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido previamente testeado.
 
 ## Gestión de conflictos
 **Conflicto 1: Un compañero deja el grupo**
