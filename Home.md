@@ -40,36 +40,53 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 >* Reuniones regulares.
 >* Feedback constructivo.
 
-4. Conflictos personales entre miembros del equipo
+4. Conflictos personales entre miembros del equipo.
 >* Intervención temprana.
 >* Mediación.
 >* Establecer normas de comportamiento.
 
-5. Problemas de gestión del tiempo
+5. Problemas de gestión del tiempo.
 >* Planificación efectiva.
 
-6. Falta de compromiso
+6. Falta de compromiso.
 >* Reunión de equipo.
 >* Establecer metas claras.
 >* Reconocimiento de desempeño.
 
-7. Falta de habilidades
+7. Falta de habilidades.
 >* Identificación de las habilidades faltantes.
 >* Intercambio de conocimientos entre los miembros del equipo.
 >* Adquisición de nuevos conocimientos y habilidades por métodos externos.
 
-8. Falta de motivación
+8. Falta de motivación.
 >* Reunión de motivación.
 >* Rotación de tareas.
 
 ## Selección de herramientas
 **Las herramientas que utilizaremos para el desarrollo del proyecto son:**
-* Visual Studio Code: se han incorporado extensiones específicas para mejorar la productividad y la experiencia de codificación. Algunas extensiones son:
-> * Language Support for Java.
-* Xampp: paquete que incluye Apache y MariaDB entre otros, facilitando la configuración de un entorno de desarrollo local. MariaDB se utiliza como sistema de gestión de base de datos relacional, proporcionando una solución robusta y de alto rendimiento.
-* LucidApp. Para el diseño de diagramas.
-* Git. Para el control de versiones.
-* Discord. Para las reuniones online.
-* phpmyadmin. Como cliente de bases de datos.
+1. Visual Studio Code: se han incorporado extensiones específicas para mejorar la productividad y la experiencia de codificación. Algunas extensiones son:
+>* Language Support for Java.
+>* Spring Boot Tools. Proporciona soporte a la hora de codificar los archivos .java específicos de Spring, así como el application properties y el application.yml. También permite depurar y ejecutar el proyecto desde el IDE.
+>* GitHub Copilot. Para agilizar el proceso de codificación.
+2. Xampp: paquete que incluye Apache y MariaDB entre otros, facilitando la configuración de un entorno de desarrollo local. MariaDB se utiliza como sistema de gestión de base de datos relacional, proporcionando una solución robusta y de alto rendimiento.
+3. LucidApp. Para el diseño de diagramas.
+4. Git. Para el control de versiones.
+5. Discord y WhatsApp. Para las reuniones online y la comunicación general respectivamente.
 
-# 
+# Análisis del Sistema.
+## Diagrama de casos de uso.
+## Modelo conceptual de datos.
+## Modelo de interfaz de usuario y navegación.
+
+# Diseño y construcción del sistema.
+## Diagrama de contexto C4.
+## Diagrama de contenedores C4.
+## Diagrama de componentes C4.
+## Diagramas de clases UML.
+## Diagrama de arquitectura física.
+
+# Pruebas del sistema.
+## Pruebas unitarias y de integración.
+## Pruebas funcionales.
+## Análisis estático de código.
+## Auditoría web.
