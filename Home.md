@@ -1,5 +1,5 @@
 # Planificación
-## Roles asignados
+### Roles asignados
 
 **Roles de la metodología Scrum**
 * Scrum Master: Todos.
