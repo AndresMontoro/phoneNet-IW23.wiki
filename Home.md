@@ -1,5 +1,5 @@
 # Planificación
-### Roles asignados
+## Roles asignados
 
 **Roles de la metodología Scrum**
 * Scrum Master: Todos.
@@ -11,20 +11,20 @@
 * Tester: Todos.
 * Administrador de sistemas: Todos.
 
-# Periodicidad y ubicación de reuniones
+## Periodicidad y ubicación de reuniones
 Daily Scrum: reunión de 15 mins online en la que discutiremos qué se ha hecho.
 Sprint Planning: reunión presencial en la ESI en la que decidiremos los objetivos del siguiente sprint y cómo los implementaremos.
 Sprint Review Meeting: reunión online en la que veremos el resultado de la Sprint (cada sprint durará dos semanas.
 Sprint Restrospective Meeting: reunión presencial en la ESI en la que veremos las impresiones del sprint y posibles mejoras.
 
-# Roadmap del proyecto
+## Roadmap del proyecto
 Definido en los MileStore del proyecto.
 
 
-# Definición del DONE
+## Definición del DONE
 Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido previamente testeado.
 
-# Gestión de conflictos
+## Gestión de conflictos
 **Conflicto 1: Un compañero deja el grupo**
 > * Comunicación abierta.
 > * Reasignación de tareas.
@@ -61,8 +61,11 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 > * Reunión de motivación.
 > * Rotación de tareas.
 
-# Selección de herramientas
-* Visual Studio Code.
+## Selección de herramientas
+**Las herramientas que utilizaremos para el desarrollo del proyecto son:**
+* Visual Studio Code: se han incorporado extensiones específicas para mejorar la productividad y la experiencia de codificación. Algunas extensiones son:
+> * Language Support for Java.
+* Xampp: paquete que incluye Apache y MariaDB entre otros, facilitando la configuración de un entorno de desarrollo local. MariaDB se utiliza como sistema de gestión de base de datos relacional, proporcionando una solución robusta y de alto rendimiento.
 * LucidApp. Para el diseño de diagramas.
 * Git. Para el control de versiones.
 * Discord. Para las reuniones online.
