@@ -2,14 +2,14 @@
 ## Roles asignados
 
 **Roles de la metodología Scrum**
-> * Scrum Master: Todos.
-> * Product owner: Todos.
-> * Arquitecto software: Todos.
-> * Analista: Todos.
-> * Diseñador: Todos.
-> * Programador: Todos.
-> * Tester: Todos.
-> * Administrador de sistemas: Todos.
+* Scrum Master: Todos.
+* Product owner: Todos.
+* Arquitecto software: Todos.
+* Analista: Todos.
+* Diseñador: Todos.
+* Programador: Todos.
+* Tester: Todos.
+* Administrador de sistemas: Todos.
 
 ## Periodicidad y ubicación de reuniones
 **La planificación y ubicación de las reuniones es la siguiente:**
