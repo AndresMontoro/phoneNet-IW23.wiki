@@ -88,7 +88,10 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 ## Diagrama de contexto C4.
 ![Diagrama de contexto](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/c722399e-41cc-4046-a77a-7bc7f0d0e762)
 ## Diagrama de contenedores C4.
+![Container](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/40b39535-3c0e-494e-aef5-abd9181c3989)
 ## Diagrama de componentes C4.
+![component](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/1a49dcfd-2b39-45b8-80b5-d49759717bf0)
+
 ## Diagramas de clases UML.
 ![Clase UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/34d6d9cb-3006-4209-a893-7c508d07b5ba)
 
