@@ -86,7 +86,7 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 
 # Diseño y construcción del sistema.
 ## Diagrama de contexto C4.
-![Diagrama de contexto](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/c722399e-41cc-4046-a77a-7bc7f0d0e762){width=200px}
+![Diagrama de contexto](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/c722399e-41cc-4046-a77a-7bc7f0d0e762)
 ## Diagrama de contenedores C4.
 ![Container](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/40b39535-3c0e-494e-aef5-abd9181c3989)
 ## Diagrama de componentes C4.
