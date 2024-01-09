@@ -76,6 +76,20 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 7. Discord y WhatsApp. Para las reuniones online y la comunicación general respectivamente.
 
 # Requisitos del Sistema.
+## Objetivos de Negocio.
+
+Una empresa de telecomunicaciones que se posiciona como Operadora Móvil Virtual (OMV), recientemente establecida, se encuentra en la necesidad imperante de desarrollar un innovador software. Este software está concebido con la finalidad de proporcionar a sus clientes una experiencia fluida y accesible para llevar a cabo las gestiones cotidianas relacionadas con la contratación de servicios y la consulta de consumos.
+
+En pos de optimizar la interacción y satisfacción de los usuarios, se proyecta la creación de un entorno virtual que simplifique y agilice las transacciones habituales. Este entorno abarca desde los procesos asociados a la contratación de servicios hasta la consulta de los consumos, asegurando una experiencia integral y eficiente.
+
+La visión detrás de este desarrollo software es ofrecer a los clientes de la OMV una plataforma intuitiva, que les permita llevar a cabo estas gestiones de manera sencilla y conveniente. Se busca no solo satisfacer las expectativas operativas del cliente, sino también establecer un diferenciador competitivo mediante la implementación de un sistema tecnológico que proporcione un alto nivel de conveniencia y usabilidad. Este enfoque no solo fortalecerá la relación con los clientes existentes, sino que también posibilitará a la empresa atraer a nuevos usuarios, consolidando así su posición en el mercado de las telecomunicaciones.
+
+## Objetivos del Sistema.
+
+Los objetivos del sistema son principalmente proporcionar un front-office y un back-office:
+1. Proporcionar un Front-Office. El sistema permitirá a los usuarios contratar (o cambiar) los servicios de fibra, móvil, fijo o combinados. Los usuarios podrán consultar el volumen mensual y el desglose de llamadas, sms y consumo (diario) de datos 5G. Asimismo, podrán descargar las facturas generadas en PDF. La plataforma permitirá a los usuarios activar opciones como roaming, compartir datos entre líneas o bloquear números especiales. El sistema canalizará las consultas o reclamaciones (online u offline) realizadas por los clientes para que sean atendidas por empleados de la empresa.
+2. Proporcionar un Back-Office. El departamento de ventas y marketing podrá gestionar las características y las tarifas de los servicios prestados. El departamento de atención al cliente se encargará de gestionar los contratos establecidos y atender las consultas/reclamaciones enviadas por los clientes. El departamento de finanzas se encargará de generar y enviar las facturas.
+
 
 # Análisis del Sistema.
 ## Diagrama de casos de uso.
