@@ -69,8 +69,8 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 >* Spring Boot Tools. Proporciona soporte a la hora de codificar los archivos .java específicos de Spring, así como el application properties y el application.yml. También permite depurar y ejecutar el proyecto desde el IDE.
 >* GitHub Copilot. Para agilizar el proceso de codificación.
 2. Xampp: paquete que incluye Apache y MariaDB entre otros, facilitando la configuración de un entorno de desarrollo local. MariaDB se utiliza como sistema de gestión de base de datos relacional, proporcionando una solución robusta y de alto rendimiento.
-3.
-4.
+3. Amazon Web Services. Para realizar un despliegue rápido y seguro del proyecto.
+4. MySQL Workbench. Para trabajar con la base de datos de forma remota, conectando esta a Amazon Web Services.
 5. Lucid.App y Icepanel.io. Para el diseño de diagramas.
 6. Git. Para el control de versiones.
 7. Discord y WhatsApp. Para las reuniones online y la comunicación general respectivamente.
