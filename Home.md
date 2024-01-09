@@ -182,6 +182,16 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 # Pruebas del sistema.
 ## Pruebas unitarias y de integración.
+
+Prueba unitaria de la función deleteUser de UserDetailsServiceImpl
+![pruebaUnitaria](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/23976280-c043-440b-a649-2baf81094a79)
+![pruebaUnitariaCMD](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a39da419-2e54-4302-b117-1de7ccdf78d9)
+
+Prueba de integración de la función findAll de UserDetailsServiceImpl
+![pruebaIntegracion](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/e337ea03-f281-42dc-8ab4-a61b0151bd77)
+![pruebaIntegracion2](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a4d1329c-6423-462c-8402-99e75caacbe0)
+
+
 ## Pruebas funcionales.
 ## Análisis estático de código.
 ## Auditoría web.
