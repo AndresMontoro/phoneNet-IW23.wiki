@@ -83,6 +83,7 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 
 
 ## Modelo de interfaz de usuario y navegación.
+![Conceptual de datos](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/34d6d9cb-3006-4209-a893-7c508d07b5ba)
 
 # Diseño y construcción del sistema.
 ## Diagrama de contexto C4.
@@ -93,7 +94,6 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 ![component](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/1a49dcfd-2b39-45b8-80b5-d49759717bf0)
 
 ## Diagramas de clases UML.
-![Clase UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/34d6d9cb-3006-4209-a893-7c508d07b5ba)
 
 ## Diagrama de arquitectura física.
 
