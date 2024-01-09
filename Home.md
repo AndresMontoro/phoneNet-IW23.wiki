@@ -153,9 +153,6 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 8. Cumplimiento normativo.
 
-## Requisitos de información.
-
-
 # Análisis del Sistema.
 ## Diagrama de casos de uso.
 
