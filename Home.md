@@ -180,6 +180,9 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 ## Diagrama de arquitectura física.
 
+![Diagrama de red genérico](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a0b5848a-0cec-4a8e-b13a-1edf48b6d1ab)
+
+
 # Pruebas del sistema.
 ## Pruebas unitarias y de integración.
 ## Pruebas funcionales.
