@@ -115,41 +115,40 @@ Los requisitos no funcionales son esenciales para asegurar que el software no so
 
 Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 1. Rendimiento.
-   a. El sistema debe procesar las solicitudes de contratación y cancelación de productos en un tiempo máximo de 3 segundos, garantizando una respuesta 
+   >* El sistema debe procesar las solicitudes de contratación y cancelación de productos en un tiempo máximo de 3 segundos, garantizando una respuesta 
    rápida para los usuarios.
-   b. El tiempo de descarga de facturas en formato PDF no debe exceder 3 segundos, asegurando eficiencia en la entrega de documentos.
+   >* El tiempo de descarga de facturas en formato PDF no debe exceder 3 segundos, asegurando eficiencia en la entrega de documentos.
 
 
 2. Disponibilidad.
-   a. El sistema debe estar disponible las 24 horas del día, los 7 días de la semana. (Esto no será así debido al plan elegido de AWS para el despliegue 
+   >* El sistema debe estar disponible las 24 horas del día, los 7 días de la semana. (Esto no será así debido al plan elegido de AWS para el despliegue 
    del proyecto).
 
 
 3. Seguridad.
-   a. Para acceder al sistema, el usuario debe identificarse mediante un usuario y contraseña.
+   >* Para acceder al sistema, el usuario debe identificarse mediante un usuario y contraseña.
 
 
 4. Usabilidad.
-   a. La interfaz de usuario debe ser intuitiva y fácil de usar, con un tiempo de aprendizaje máximo de 15 minutos para nuevos usuarios.
-   b. Las consultas de consumos así como la información de los productos deben presentarse de manera clara y comprensible para los usuarios.
+   >* La interfaz de usuario debe ser intuitiva y fácil de usar, con un tiempo de aprendizaje máximo de 15 minutos para nuevos usuarios.
+   >* Las consultas de consumos así como la información de los productos deben presentarse de manera clara y comprensible para los usuarios.
 
 
 5. Escalabilidad.
-   a. En cuanto al software, el código está construido de una forma lo más modular posible para permitir añadir nuevas funcionalidades de una manera 
+   >* En cuanto al software, el código está construido de una forma lo más modular posible para permitir añadir nuevas funcionalidades de una manera 
    sencilla gracias al uso del patrón arquitectónico en tres capas (presentación, negocio y datos).
-   b. En cuanto a hardware, AWS nos permite contratar un plan que, en el momento en el que el rendimiento del servidor llegue al límite, levantará por sí 
+   >* En cuanto a hardware, AWS nos permite contratar un plan que, en el momento en el que el rendimiento del servidor llegue al límite, levantará por sí 
    solo otra máquina más para compensar la carga de trabajo (escalabilidad horizontal)… También podríamos contratar un plan con mejores prestaciones si 
    fuese necesario (escalabilidad vertical).
 
 
 6. Interoperabilidad.
-   a. El sistema debe ser compatible con navegadores web populares y dispositivos móviles comunes para garantizar la accesibilidad desde diferentes 
+   >* El sistema debe ser compatible con navegadores web populares y dispositivos móviles comunes para garantizar la accesibilidad desde diferentes 
    plataformas.
 
 
 7. Mantenibilidad.
-a. El código del sistema debe distribuirse en archivos siguiendo el patrón arquitectónico en capas (presentación, negocio y datos) y debe estar 
-documentado adecuadamente para facilitar su mantenimiento.
+   >* El código del sistema debe distribuirse en archivos siguiendo el patrón arquitectónico en capas (presentación, negocio y datos) y debe estar documentado adecuadamente para facilitar su mantenimiento.
 
 
 8. Cumplimiento normativo.
