@@ -148,13 +148,13 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 
 7. Mantenibilidad.
-   a. El código del sistema debe distribuirse en archivos siguiendo el patrón arquitectónico en capas (presentación, negocio y datos) y debe estar 
-   documentado adecuadamente para facilitar su mantenimiento.
+a. El código del sistema debe distribuirse en archivos siguiendo el patrón arquitectónico en capas (presentación, negocio y datos) y debe estar 
+documentado adecuadamente para facilitar su mantenimiento.
 
 
 8. Cumplimiento normativo.
 
-##Requisitos de información.
+## Requisitos de información.
 
 
 # Análisis del Sistema.
