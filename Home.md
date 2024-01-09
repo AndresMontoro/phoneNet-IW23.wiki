@@ -75,6 +75,8 @@ Un ticket se dará por DONE cuando esté subido al repositorio, habiendo sido pr
 6. Git. Para el control de versiones.
 7. Discord y WhatsApp. Para las reuniones online y la comunicación general respectivamente.
 
+# Requisitos del Sistema.
+
 # Análisis del Sistema.
 ## Diagrama de casos de uso.
 
