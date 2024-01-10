@@ -198,6 +198,23 @@ Prueba de integración de la función findAll de UserDetailsServiceImpl
 
 
 ## Pruebas funcionales.
+
+Prueba funcional manual sobre el botón de inicio de sesión y el botón de cierre de sesión de la aplicación.
+
+Primero abriremos nuestra aplicación en funcionamiento
+![1](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a26a1853-4af0-4889-840d-a9ccf26021b9)
+
+Iremos hacia el área de empleado, vamos a probar las credenciales "admin" "admin" de un usuario existente en nuestra base de datos
+![2](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/4842d6b1-94f9-49d5-868f-7e76b464aa87)
+
+Ya dentro, pulsamos sobre cerrar sesión, botón ubicado arriba a la derecha de la página
+![3](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/f113aa4a-936f-4e04-ac25-a362152aba8a)
+![1](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a7682a04-460b-4aaa-8548-8662bd8004b9)
+
+Y comprobamos que se cierra la sesión correctamente.
+
+>* En el caso de realizar todas las pruebas funcionales de la aplicación, se debería hacer de forma automática con alguna herramienta como Selenium, teniendo previamente que añadirlo en las dependencias en nuestro archivo pom.xml
+
 ## Análisis estático de código.
 ## Auditoría web.
 
