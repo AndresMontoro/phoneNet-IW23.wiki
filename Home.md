@@ -167,11 +167,11 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 # Diseño y construcción del sistema.
 ## Diagrama de contexto C4.
-![Diagrama de contexto](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/c722399e-41cc-4046-a77a-7bc7f0d0e762)
+![1](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/2ad92026-3dce-4402-89a1-ddf5b96caf67)
 ## Diagrama de contenedores C4.
-![Container](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/40b39535-3c0e-494e-aef5-abd9181c3989)
+![2](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/3668c93d-4fb5-4b4c-802a-ce8536b1331e)
 ## Diagrama de componentes C4.
-![component](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/1a49dcfd-2b39-45b8-80b5-d49759717bf0)
+![3](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/7b9d2cf3-afcd-4ab8-9ef7-bf59ad7ed629)
 ## Diagramas de clases UML.
 ![UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/ce8dfbf9-d18d-41a1-b313-8abeb4aaeb7d)
 
