@@ -216,5 +216,8 @@ Y comprobamos que se cierra la sesión correctamente.
 >* En el caso de realizar todas las pruebas funcionales de la aplicación, se debería hacer de forma automática con una herramienta como Selenium, teniendo previamente que añadirlo en las dependencias en nuestro archivo pom.xml
 
 ## Análisis estático de código.
+
+Para realizar un análisis estático del código de nuestra aplicación, utilizaremos SonarCloud.
+
 ## Auditoría web.
 
