@@ -172,8 +172,10 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 ![Container](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/40b39535-3c0e-494e-aef5-abd9181c3989)
 ## Diagrama de componentes C4.
 ![component](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/1a49dcfd-2b39-45b8-80b5-d49759717bf0)
-
 ## Diagramas de clases UML.
+![UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/ce8dfbf9-d18d-41a1-b313-8abeb4aaeb7d)
+
+
 
 ## Diagrama de arquitectura física.
 
