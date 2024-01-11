@@ -221,6 +221,11 @@ Y comprobamos que se cierra la sesión correctamente.
 
 Para realizar un análisis estático del código de nuestra aplicación, utilizaremos SonarCloud.
 
+![imageee](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/503a640b-9656-4efa-adaf-f97971b6273a)
+
+En resumen, no hay vulnerabilidades de  se podría hacer una revisión para abordar los problemas de fiabilidad y mantenibilidad. Mejorar estos aspectos es esencial para garantizar la calidad y la
+fiabilidad del software a largo plazo.
+
 ## Auditoría web.
 
 Vamos a realizar una prueba de auditoría simple, en la que tratamos de acceder a las funciones del administrador desde un usuario sin rol de administrador:
