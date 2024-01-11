@@ -223,3 +223,11 @@ Para realizar un análisis estático del código de nuestra aplicación, utiliza
 
 ## Auditoría web.
 
+Vamos a realizar una prueba de auditoría simple, en la que tratamos de acceder a las funciones del administrador desde un usuario sin rol de administrador:
+
+![1](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/5c41b404-09fd-457b-9b63-19675f093852)
+![2](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/ee737e66-0b31-4a86-be3f-8e91d3346acc)
+![3](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/6816a8bd-d25e-495d-8989-4532c3cfdd9a)
+
+Como podemos ver, nos da acceso denegado a las vistas del administrador y podemos comprobar que hemos detectado un fallo en el que el usuario sin permisos de administrador, aunque no tenga acceso a la vista como tal, si que puede llegar a ver las funciones y enlaces de la vista del administrador, pudiendo generar problemas de seguridad.
+
