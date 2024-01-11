@@ -163,7 +163,7 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 
 
 ## Modelo de interfaz de usuario y navegación.
-![Conceptual de datos](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/34d6d9cb-3006-4209-a893-7c508d07b5ba)
+![Clase_UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/8b5b07ba-eb35-45d3-a921-479ec471e995)
 
 # Diseño y construcción del sistema.
 ## Diagrama de contexto C4.
