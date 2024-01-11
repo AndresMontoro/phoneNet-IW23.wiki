@@ -160,10 +160,10 @@ Algunos de los requisitos no funcionales que el sistema ha de cumplir son:
 ![Copia de Diagrama de caso de uso - Administrador - Diagrama de caso de uso (1)](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/253f03b3-1804-440f-a75c-6e8940efbf50)
 
 ## Modelo conceptual de datos.
+![Clase_UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/bacbd2b5-f1fb-43aa-9d13-9094da1809e6)
 
 
 ## Modelo de interfaz de usuario y navegación.
-![Clase_UML](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/8b5b07ba-eb35-45d3-a921-479ec471e995)
 
 # Diseño y construcción del sistema.
 ## Diagrama de contexto C4.
