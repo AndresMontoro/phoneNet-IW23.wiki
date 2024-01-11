@@ -231,5 +231,4 @@ Accedemos con nuestras credenciales.
 Obtenemos el acceso denegado.
 ![3](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/6816a8bd-d25e-495d-8989-4532c3cfdd9a)
 
-Como podemos ver, nos da acceso denegado a las vistas del administrador y podemos comprobar que hemos detectado un fallo en el que el usuario sin permisos de administrador, aunque no tenga acceso a la vista como tal, si que puede llegar a ver las funciones y enlaces de la vista del administrador, pudiendo generar problemas de seguridad.
-
+Como podemos ver, nos da acceso denegado a las vistas del administrador.
