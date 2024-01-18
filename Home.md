@@ -231,6 +231,7 @@ fiabilidad del software a largo plazo.
 
 ## Auditoría web.
 Aquí añadimos una prueba de auditoría con Lighthouse y un enlace al archivo con toda la información, en este caso de Mi Perfil
+
 ![image](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/f8fee657-d8ba-4b39-b66f-37af7e5786aa)
 
 [Prueba de Auditoría de Mi Perfil.pdf](https://github.com/AndresMontoro/phoneNet-IW23/files/13980773/Prueba.de.Auditoria.de.Mi.Perfil.pdf)
