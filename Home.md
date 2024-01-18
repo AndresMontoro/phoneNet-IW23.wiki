@@ -198,7 +198,7 @@ Prueba unitaria de la función deleteUser de UserDetailsServiceImpl
 
 Prueba de integración de la función findAll de UserDetailsServiceImpl
 
-![pruebaIntegracion](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/e337ea03-f281-42dc-8ab4-a61b0151bd77)
+![intintint](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/d3d4732a-c88e-410e-b116-0e3e3515f8ed)
 ![pruebaIntegracion2](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a4d1329c-6423-462c-8402-99e75caacbe0)
 
 
