@@ -231,12 +231,5 @@ fiabilidad del software a largo plazo.
 
 ## Auditoría web.
 
-Vamos a realizar una prueba de auditoría simple, en la que tratamos de acceder a las funciones del administrador desde un usuario sin rol de administrador:
-Accedemos al área de empleados.
-![1](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/5c41b404-09fd-457b-9b63-19675f093852)
-Accedemos con nuestras credenciales.
-![2](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/ee737e66-0b31-4a86-be3f-8e91d3346acc)
-Obtenemos el acceso denegado.
-![3](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/6816a8bd-d25e-495d-8989-4532c3cfdd9a)
+[download.pdf](https://github.com/AndresMontoro/phoneNet-IW23/files/13980755/download.pdf)
 
-Como podemos ver, nos da acceso denegado a las vistas del administrador.
