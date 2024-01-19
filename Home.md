@@ -201,6 +201,9 @@ Prueba de integración de la función findAll de UserDetailsServiceImpl
 ![intintint](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/d3d4732a-c88e-410e-b116-0e3e3515f8ed)
 ![pruebaIntegracion2](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/a4d1329c-6423-462c-8402-99e75caacbe0)
 
+Prueba de integración de la función findByUsername de UserDetailsServiceImpl
+![wewewe](https://github.com/AndresMontoro/phoneNet-IW23/assets/147847782/4ac8e967-2a6d-431c-b3c6-2554e2d25018)
+
 
 ## Pruebas funcionales.
 
