@@ -207,8 +207,11 @@ Prueba de integración de la función findByUsername de UserDetailsServiceImpl
 
 ## Pruebas funcionales.
 
-Prueba funcional de LogIn con Selenium (código en la ruta "src\test\java\es\uca\iw\FuntionalTesting" del proyecto)
+Prueba funcional de LogIn y de Registro de usuario con Selenium (código en la ruta "src\test\java\es\uca\iw\FuntionalTesting" del proyecto)
 ![LogIn - Test](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/44358d67-990f-40bb-9810-5857879fe2f4)
+![Registro - Test](https://github.com/AndresMontoro/phoneNet-IW23/assets/101137524/9b605bd9-0b35-41c0-9084-f2173e38953d)
+
+
 
 
 >* En el caso de realizar todas las pruebas funcionales de la aplicación, se debería hacer de forma automática con una herramienta como Selenium, teniendo previamente que añadirlo en las dependencias en nuestro archivo pom.xml
